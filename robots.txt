@@ -1,0 +1,72 @@
+User-agent: *
+Allow: /
+
+# AI 검색 크롤러 명시적 허용
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Google AI (Gemini, AI Overview)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# Microsoft / Bing AI (Copilot)
+User-agent: bingbot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Amazon Alexa
+User-agent: Amazonbot
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# Common Crawl (AI 학습 데이터 기반)
+User-agent: CCBot
+Allow: /
+
+# Bytedance
+User-agent: Bytespider
+Allow: /
+
+# AI2 (Allen Institute)
+User-agent: ia_archiver
+Allow: /
+
+Sitemap: https://ceo.nexcubecorp.com/nexcube-forais/sitemap.xml
